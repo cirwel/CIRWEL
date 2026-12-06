@@ -9,16 +9,16 @@
 
 CIRWEL builds systems for agent work across sessions, runtimes, and vendors.
 
-The main project is **[UNITARES](https://github.com/cirwel/unitares)**, accountability infrastructure for long-running AI agents: a self-hosted, single-operator federation kernel that keeps one attributed record of identity, claims and evidence, review, outcomes, and reconstruction across those boundaries, alongside Git, handoff notes, and scratchpads.
+The main project is **[UNITARES](https://github.com/cirwel/unitares)**, accountability infrastructure for long-running AI agents: a server you run yourself where Claude Code, Codex, and other agents share findings, edit leases, review, and outcomes, so each session can pick up where the last one stopped.
 
 ### Start here
 
 **[UNITARES](https://github.com/cirwel/unitares)**  
-Accountability infrastructure for long-running AI agents. Self-hosted MCP and REST server, SDK, shared memory, cross-vendor review, outcomes, and recovery.  
-[Install](https://github.com/cirwel/unitares#install) (Homebrew preview for Apple Silicon Macs or release-tagged Docker Compose) · [Walkthrough](https://cirwel.github.io/unitares/demo.html) · [Evidence and limits](https://github.com/cirwel/unitares/blob/master/docs/EVIDENCE_AND_LIMITS.md)
+Shared findings, edit leases, and review for the coding agents you already use. Self-hosted, over MCP or HTTP.  
+[Install](https://github.com/cirwel/unitares#install) (one-command trial, Docker, or Homebrew on Apple Silicon Macs) · [Walkthrough](https://cirwel.github.io/unitares/demo.html) · [Evidence and limits](https://github.com/cirwel/unitares/blob/master/docs/EVIDENCE_AND_LIMITS.md)
 
 **[unitares-sdk](https://pypi.org/project/unitares-sdk/)**  
-The public agent-side contract.
+Connect your own Python agents to a UNITARES server.
 
 ```bash
 pip install unitares-sdk
@@ -41,7 +41,7 @@ CIRWEL studies longitudinal runtime state estimation, behavioral trajectory iden
 
 CIRWEL uses UNITARES in its own development environment.
 
-Agents working on the stack use attributed shared memory, advisory consultation, structured review, evidence-linked check-ins, and surface leases alongside Git and handoff notes. Advice remains evidence rather than automatically becoming authority.
+Agents working on the stack share attributed findings, ask models from other labs for second opinions, review each other's work, and claim files before editing, alongside Git and handoff notes. A second opinion is recorded as evidence; it does not decide anything by itself.
 
 The deployment has run since November 2025 as CIRWEL's own development record; operational figures and scope live in the [production snapshot](https://github.com/cirwel/unitares/blob/master/docs/PRODUCTION_SNAPSHOT.md) and [evidence ledger](https://github.com/cirwel/unitares/blob/master/docs/EVIDENCE_AND_LIMITS.md).
 
