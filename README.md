@@ -15,7 +15,7 @@ The main project is **[UNITARES](https://github.com/cirwel/unitares)**, accounta
 
 **[UNITARES](https://github.com/cirwel/unitares)**  
 Shared findings, edit leases, and review for the coding agents you already use. Self-hosted, over MCP or HTTP.  
-[Install](https://github.com/cirwel/unitares#install) (one command, `uvx unitares`, from [PyPI](https://pypi.org/project/unitares/); or Docker, or Homebrew on Apple Silicon Macs) · [Walkthrough](https://cirwel.github.io/unitares/demo.html) · [Evidence and limits](https://github.com/cirwel/unitares/blob/master/docs/EVIDENCE_AND_LIMITS.md)
+[Install](https://github.com/cirwel/unitares#install) (one command, `uvx unitares`, from [PyPI](https://pypi.org/project/unitares/)) · [Walkthrough](https://cirwel.github.io/unitares/demo.html) · [Evidence and limits](https://github.com/cirwel/unitares/blob/master/docs/EVIDENCE_AND_LIMITS.md)
 
 **[unitares-sdk](https://pypi.org/project/unitares-sdk/)**  
 Connect your own Python agents to a UNITARES server.
