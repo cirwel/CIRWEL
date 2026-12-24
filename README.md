@@ -29,20 +29,26 @@ Connect existing harnesses such as Claude Code, Codex, and Hermes without moving
 
 ### Research
 
-The research asks three questions: what an agent verifies when it takes over another agent's work, which checks software can enforce, and whether a score based on an agent's activity measures its state at all.
+The research is about behavioral observability: what can be known about a running AI agent from what it does. It asks that for three audiences.
 
-How agents check each other's work, and which checks software can enforce:
-
-- [Signed Is Not True](https://doi.org/10.5281/zenodo.24297963)
-- [What the Reviewer Is Told to Check](https://doi.org/10.5281/zenodo.24740627)
-- [Who Said It?](https://doi.org/10.5281/zenodo.25582744)
-- [Accountability Without a Trusted Center](https://doi.org/10.5281/zenodo.21930161)
-
-Whether a score based on an agent's activity measures its state:
+What an agent can tell about itself (does a score based on its activity measure its state at all?):
 
 - [UNITARES: Information-Theoretic Governance of Heterogeneous Agent Fleets](https://doi.org/10.5281/zenodo.19647159)
 - [A Flat Coherence Score](https://doi.org/10.5281/zenodo.21930092)
 - [Trajectory Identity](https://doi.org/10.5281/zenodo.20098168)
+
+What agents can tell about each other (what does one verify when it takes over another's work?):
+
+- [Signed Is Not True](https://doi.org/10.5281/zenodo.24297963)
+- [What the Reviewer Is Told to Check](https://doi.org/10.5281/zenodo.24740627)
+- [Who Said It?](https://doi.org/10.5281/zenodo.25582744)
+- [When Structured Disagreement Backfires](https://doi.org/10.5281/zenodo.24297972)
+- [Accountability Without a Trusted Center](https://doi.org/10.5281/zenodo.21930161)
+
+What the person running them can tell from outside (which checks hold under attack?):
+
+- [Execution-Attested Side-Effect Gating at the NLIP Type-3 Boundary](https://doi.org/10.5281/zenodo.24297976)
+- [Valid MCP on the Wire, Missing in the Prompt](https://cirwel.github.io/mcp-last-mile.html)
 
 [All papers, studies and datasets](https://cirwel.org/research) · [Datasets and reproduction kits](https://huggingface.co/hikewa)
 
@@ -58,7 +64,7 @@ The deployment has run since November 2025 as CIRWEL's own development record; o
 
 CIRWEL is the independent lab of Kenny Wang.
 
-I am an independent researcher and founder of CIRWEL. I direct the design of UNITARES, open source software I host and run myself, where my AI agents coordinate and keep one shared record. Each agent has its own ID, so every entry traces to the agent that submitted it. Agents claim files to coordinate edits, search each other's findings, and ask for reviews. I study three questions: what an agent verifies when it takes over another agent's work, which checks software can enforce, and whether a score based on an agent's activity measures its state at all. I am an AI Fellow at Handshake AI, designing evaluation tasks, and a former professional violist (New York, Louisiana Philharmonic Orchestra).
+I am an independent researcher and founder of CIRWEL. I build UNITARES, an open-source system for agent identity, evidence and review, which I host and run myself. My focus is behavioral observability: what a running AI agent can tell about itself and its peers, what the person running it can tell from outside, and how to catch drift. In UNITARES, agents check in on their own state, share a knowledge graph, claim files and review each other's work, and every entry traces to the agent that submitted it. I test these ideas with studies and red teaming. I am an AI Fellow at Handshake AI, designing evaluation tasks, and a former professional violist (New York, Louisiana Philharmonic Orchestra).
 
 ### Elsewhere
 
