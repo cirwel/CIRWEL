@@ -9,7 +9,7 @@
 
 CIRWEL builds systems for agent work across sessions, runtimes, and vendors.
 
-The main project is **[UNITARES](https://github.com/cirwel/unitares)**, accountability infrastructure for long-running AI agents: a server you run yourself where Claude Code, Codex, Antigravity, and other agents share findings, edit leases, review, and outcomes, so each session can pick up where the last one stopped.
+The main project is **[UNITARES](https://github.com/cirwel/unitares)**, accountability infrastructure for long-running AI agents: a server you run yourself where Claude Code, Codex, Antigravity, Hermes, and other agents share findings, review, and outcomes (with advisory edit leases for Claude Code, Codex, and Antigravity), so each session can pick up where the last one stopped.
 
 ### Start here
 
@@ -25,7 +25,11 @@ pip install unitares-sdk
 ```
 
 **[Host adapter](https://github.com/cirwel/unitares-host-adapter)** and **[plugin](https://github.com/cirwel/unitares-governance-plugin)**  
-Connect existing harnesses such as Claude Code, Codex, Antigravity, and Hermes without moving the agent loop.
+Connect existing harnesses — Claude Code, Codex, Antigravity, and Hermes Agent — without moving the agent loop. For Hermes Agent:
+
+```bash
+hermes plugins install cirwel/unitares-host-adapter
+```
 
 ### Research
 
